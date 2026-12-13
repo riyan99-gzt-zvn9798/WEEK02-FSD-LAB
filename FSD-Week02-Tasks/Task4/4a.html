@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Travel blog article about the lakes of the Canadian Rockies">
+    <title>Wanderlust Diaries - A Week Among the Lakes of the Rockies</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; color: #222;
+               line-height: 1.6; }
+        .skip { position: absolute; left: -999px; }
+        .skip:focus { left: 10px; top: 10px; background: #fff; padding: 6px; }
+        header { background: #124559; color: #fff; padding: 16px 40px; }
+        header h1 { margin: 0; font-size: 30px; }
+        header p { margin: 0; color: #cfe3ea; }
+        nav { background: #01161e; padding: 10px 40px; }
+        nav a { color: #fff; margin-right: 26px; text-decoration: none; font-weight: 600; }
+        nav a:hover, nav a:focus { color: #9ad1d4; text-decoration: underline; }
+        .layout { display: flex; gap: 32px; padding: 24px 40px; }
+        main { flex: 1; }
+        article h2 { color: #124559; margin-top: 0; }
+        .meta { color: #666; font-size: 14px; }
+        figure { margin: 16px 0; }
+        img, video { width: 100%; max-width: 620px; border-radius: 6px; }
+        figcaption { font-style: italic; color: #555; font-size: 14px; }
+        aside { flex: 0 0 240px; background: #eef3f5; padding: 14px 20px; border-radius: 6px;
+                align-self: flex-start; }
+        aside h3 { color: #124559; margin-top: 0; }
+        aside li { margin-bottom: 8px; }
+        footer { background: #124559; color: #fff; text-align: center; padding: 14px; }
+        footer a { color: #9ad1d4; }
+    </style>
+</head>
+<body>
+    <!-- skip link lets keyboard users jump straight to the article -->
+    <a class="skip" href="#journey">Skip to main content</a>
+
+    <header id="top">
+        <h1>Wanderlust Diaries</h1>
+        <p>Stories and tips from the road</p>
+    </header>
+
+    <!-- nav landmark with 3 working links to parts of the page -->
+    <nav aria-label="Main navigation">
+        <a href="#journey" title="Read the article">The Journey</a>
+        <a href="#watch" title="Watch the trip video">Watch</a>
+        <a href="#related" title="See related posts">Related Posts</a>
+    </nav>
+
+    <div class="layout">
+        <main>
+            <article id="journey">
+                <h2>A Week Among the Lakes of the Rockies</h2>
+                <p class="meta">By Riyan Sunildeth &middot; 10 December 2026
+                   &middot; 4 min read</p>
+
+                <p>Some places look unreal even when you are standing in front of them.
+                   The lakes of the Canadian Rockies are like that. Glacier water fills
+                   the valleys and the fine rock dust it carries turns the lakes a bright
+                   turquoise that changes with the light.</p>
+
+                <figure>
+                    <img src="image/img004.jpg"
+                         alt="Turquoise lake with snowy peaks and a pine forest at sunrise"
+                         title="Sunrise over a glacier lake">
+                    <figcaption>Sunrise lights up the peaks above the lake.</figcaption>
+                </figure>
+
+                <p>We started each day before sunrise to reach the shore while the water
+                   was still and the crowds were small. By noon we were on the trails,
+                   and in the evenings we watched the stars come out over the valley.</p>
+
+                <h3 id="watch">Watch the Trip</h3>
+                <!-- video player with controls; poster is shown before it plays -->
+                <video controls preload="metadata" poster="image/img002.jpg"
+                       title="Trip video">
+                    <source src="video/video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </article>
+        </main>
+
+        <!-- aside landmark: related posts as a list -->
+        <aside id="related" aria-labelledby="related-title">
+            <h3 id="related-title">Related Posts</h3>
+            <ul>
+                <li><a href="#journey">Packing List for a Mountain Trip</a></li>
+                <li><a href="#journey">Best Time to Visit Glacier Lakes</a></li>
+                <li><a href="#journey">Night Photography for Beginners</a></li>
+                <li><a href="#journey">Budget Stays in the Mountains</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Wanderlust Diaries |
+           Contact: <a href="mailto:hello@wanderlust.example">hello@wanderlust.example</a> |
+           <a href="https://parks.canada.ca" target="_blank" rel="noopener noreferrer"
+              title="Opens in a new tab">Visit Parks Canada</a></p>
+    </footer>
+</body>
+</html>

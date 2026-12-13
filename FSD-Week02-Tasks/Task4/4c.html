@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4c - Product Catalog</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 0 auto; padding: 20px 30px;
+               max-width: 900px; color: #222; line-height: 1.5; }
+        header { border-bottom: 3px solid #124559; margin-bottom: 20px; }
+        header h1 { color: #124559; margin-bottom: 4px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+        caption { font-size: 20px; font-weight: bold; color: #124559; padding-bottom: 8px; }
+        th, td { border: 1px solid #ccd5da; padding: 8px; text-align: center; }
+        th { background: #124559; color: #fff; }
+        td img { width: 110px; height: 70px; object-fit: cover; border-radius: 4px; }
+        .buy { background: #124559; color: #fff; padding: 5px 14px; border-radius: 4px;
+               text-decoration: none; }
+        .buy:hover { background: #01161e; }
+        section { border-top: 1px solid #ccd5da; padding: 10px 0; }
+        section h2 { color: #124559; }
+        .details { display: flex; gap: 24px; align-items: flex-start; }
+        .details img { width: 320px; height: 200px; object-fit: cover; border-radius: 6px; }
+        dt { font-weight: bold; }
+        dd { margin: 0 0 6px 16px; }
+        iframe { width: 100%; height: 300px; border: 0; border-radius: 6px; }
+        .top { display: inline-block; margin: 16px 0; font-weight: 600; color: #124559; }
+    </style>
+</head>
+<body>
+    <header id="top">
+        <h1>Lakeside Prints - Product Catalog</h1>
+        <p>Framed photo prints of mountains, lakes and night skies.</p>
+    </header>
+
+    <!-- Top table: 3 products; each Buy link jumps to its section below -->
+    <table>
+        <caption>Our Products</caption>
+        <tr>
+            <th>Image</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Buy Link</th>
+        </tr>
+        <tr>
+            <td><img src="image/img001.jpg" alt="Alpine Dusk print"></td>
+            <td>Alpine Dusk</td>
+            <td>&#8377; 1,499</td>
+            <td><a class="buy" href="#product1">Buy</a></td>
+        </tr>
+        <tr>
+            <td><img src="image/img002.jpg" alt="Starlit Valley print"></td>
+            <td>Starlit Valley</td>
+            <td>&#8377; 1,299</td>
+            <td><a class="buy" href="#product2">Buy</a></td>
+        </tr>
+        <tr>
+            <td><img src="image/img003.jpg" alt="Golden Horizon print"></td>
+            <td>Golden Horizon</td>
+            <td>&#8377; 1,899</td>
+            <td><a class="buy" href="#product3">Buy</a></td>
+        </tr>
+    </table>
+
+    <!-- Product detail sections: heading, image and a description list -->
+    <section id="product1">
+        <h2>1. Alpine Dusk</h2>
+        <div class="details">
+            <img src="image/img001.jpg" alt="Mountain lake reflecting the peaks at dusk">
+            <dl>
+                <dt>Size</dt>        <dd>24 x 16 inches</dd>
+                <dt>Paper</dt>       <dd>Matte fine-art paper</dd>
+                <dt>Frame</dt>       <dd>Black wooden frame</dd>
+                <dt>Price</dt>       <dd>&#8377; 1,499</dd>
+                <dt>Delivery</dt>    <dd>3 - 5 working days</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="product2">
+        <h2>2. Starlit Valley</h2>
+        <div class="details">
+            <img src="image/img002.jpg" alt="Starry night sky over a mountain valley">
+            <dl>
+                <dt>Size</dt>        <dd>20 x 12 inches</dd>
+                <dt>Paper</dt>       <dd>Glossy photo paper</dd>
+                <dt>Frame</dt>       <dd>Silver metal frame</dd>
+                <dt>Price</dt>       <dd>&#8377; 1,299</dd>
+                <dt>Delivery</dt>    <dd>3 - 5 working days</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="product3">
+        <h2>3. Golden Horizon</h2>
+        <div class="details">
+            <img src="image/img003.jpg" alt="Tree on the water at sunset">
+            <dl>
+                <dt>Size</dt>        <dd>30 x 20 inches</dd>
+                <dt>Paper</dt>       <dd>Canvas</dd>
+                <dt>Frame</dt>       <dd>Walnut wooden frame</dd>
+                <dt>Price</dt>       <dd>&#8377; 1,899</dd>
+                <dt>Delivery</dt>    <dd>5 - 7 working days</dd>
+            </dl>
+        </div>
+    </section>
+
+    <!-- Embedded Google Map showing the store location -->
+    <section id="store">
+        <h2>Visit Our Store</h2>
+        <p>Lakeside Prints, Connaught Place, New Delhi</p>
+        <iframe src="https://www.google.com/maps?q=Connaught+Place,New+Delhi&amp;output=embed"
+                title="Map showing the Lakeside Prints store at Connaught Place, New Delhi"
+                allowfullscreen></iframe>
+    </section>
+
+    <!-- Back-to-top link -->
+    <a class="top" href="#top">&uarr; Back to top</a>
+</body>
+</html>
