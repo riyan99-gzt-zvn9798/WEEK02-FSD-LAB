@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1d - Thumbnail Image Gallery</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 30px 50px; color: #222; }
+        h1 { color: #1F3864; border-bottom: 2px solid #2F5496; padding-bottom: 6px; }
+        .gallery { display: flex; gap: 20px; flex-wrap: wrap; }
+        .gallery figure { margin: 0; text-align: center; }
+        .gallery img { object-fit: cover; border: 2px solid #2F5496; border-radius: 4px; }
+        .gallery img:hover { border-color: #c0392b; transform: scale(1.05); }
+        figcaption { font-size: 14px; margin-top: 4px; }
+    </style>
+</head>
+<body>
+    <h1>Image Gallery using Thumbnails</h1>
+    <p>Each picture below is a 100 &times; 100 pixel thumbnail. Click a thumbnail to open
+       the full-sized image.</p>
+
+    <div class="gallery">
+        <!-- The <img> is the thumbnail; the <a> links to the full-sized image -->
+        <figure>
+            <a href="image/img001.jpg"><img src="image/img001.jpg" alt="Mountain lake at dusk"
+               width="100" height="100" title="Click to view full size"></a>
+            <figcaption>Mountain Lake</figcaption>
+        </figure>
+        <figure>
+            <a href="image/img002.jpg"><img src="image/img002.jpg" alt="Starry night sky"
+               width="100" height="100" title="Click to view full size"></a>
+            <figcaption>Starry Night</figcaption>
+        </figure>
+        <figure>
+            <a href="image/img003.jpg"><img src="image/img003.jpg" alt="Tree at sunset"
+               width="100" height="100" title="Click to view full size"></a>
+            <figcaption>Sunset Tree</figcaption>
+        </figure>
+        <figure>
+            <a href="image/img004.jpg"><img src="image/img004.jpg" alt="Lake and forest"
+               width="100" height="100" title="Click to view full size"></a>
+            <figcaption>Forest Lake</figcaption>
+        </figure>
+    </div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN" "http://www.w3.org/TR/html4/frameset.dtd">
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>2d - Working of Frames</title>
+</head>
+<!-- the window is divided vertically into 3 columns -->
+<frameset cols="35%,35%,30%" border="4" bordercolor="#2F5496">
+    <!-- noresize stops the user from dragging the frame borders -->
+    <frame src="image.html" name="imageFrame" noresize scrolling="no">
+    <frame src="paragraph.html" name="paragraphFrame" noresize>
+    <frame src="link.html" name="linkFrame" noresize>
+    <noframes>
+        <body>
+            <p>Your browser does not support frames.</p>
+        </body>
+    </noframes>
+</frameset>
+</html>

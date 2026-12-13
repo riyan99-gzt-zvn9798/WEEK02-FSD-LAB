@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1a - Working of Lists</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 30px 50px; color: #222; }
+        h1 { color: #1F3864; border-bottom: 2px solid #2F5496; padding-bottom: 6px; }
+        h2 { color: #2F5496; margin-top: 28px; }
+        .box { background: #f4f6fa; border-left: 4px solid #2F5496; padding: 8px 20px; }
+        dt { font-weight: bold; margin-top: 8px; }
+    </style>
+</head>
+<body>
+    <h1>Working of Lists in HTML</h1>
+    <p>HTML has three kinds of lists: ordered lists (<code>&lt;ol&gt;</code>), unordered
+       lists (<code>&lt;ul&gt;</code>) and definition lists (<code>&lt;dl&gt;</code>).
+       Lists can also be placed inside one another.</p>
+
+    <!-- 1. Ordered list: items are numbered -->
+    <h2>1. Ordered List</h2>
+    <div class="box">
+        <p>Steps to create a web page:</p>
+        <ol>
+            <li>Open a text editor</li>
+            <li>Write the HTML code</li>
+            <li>Save the file with a .html extension</li>
+            <li>Open the file in a browser</li>
+        </ol>
+        <p>Ordered list with <code>type="A"</code> and <code>start="3"</code>:</p>
+        <ol type="A" start="3">
+            <li>Chrome</li>
+            <li>Firefox</li>
+            <li>Edge</li>
+        </ol>
+    </div>
+
+    <!-- 2. Unordered list: items have bullets -->
+    <h2>2. Unordered List</h2>
+    <div class="box">
+        <p>Front-end technologies:</p>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+        <p>Unordered list with square bullets:</p>
+        <ul style="list-style-type: square;">
+            <li>React</li>
+            <li>Angular</li>
+            <li>Vue</li>
+        </ul>
+    </div>
+
+    <!-- 3. Nested lists: a list inside a list item -->
+    <h2>3. Nested Lists</h2>
+    <div class="box">
+        <ul>
+            <li>Full Stack Development
+                <ul>
+                    <li>Front End
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </li>
+                    <li>Back End
+                        <ul>
+                            <li>Node.js</li>
+                            <li>Express</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li>Databases
+                <ul>
+                    <li>MySQL</li>
+                    <li>MongoDB</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 4. Ordered list inside an unordered list -->
+    <h2>4. Ordered List inside an Unordered List</h2>
+    <div class="box">
+        <ul>
+            <li>Morning routine
+                <ol>
+                    <li>Wake up at 6 AM</li>
+                    <li>Exercise</li>
+                    <li>Breakfast</li>
+                </ol>
+            </li>
+            <li>College routine
+                <ol>
+                    <li>Attend lectures</li>
+                    <li>Lab session</li>
+                    <li>Library</li>
+                </ol>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 5. Definition (description) list: term and its description -->
+    <h2>5. Definition (Description) List</h2>
+    <div class="box">
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language, used to give structure to a web page.</dd>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets, used to style and lay out a web page.</dd>
+            <dt>JavaScript</dt>
+            <dd>A programming language used to make a web page interactive.</dd>
+        </dl>
+    </div>
+</body>
+</html>

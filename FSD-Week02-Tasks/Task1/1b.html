@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1b - Working of Hyperlinks</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 30px 50px; color: #222; }
+        h1 { color: #1F3864; border-bottom: 2px solid #2F5496; padding-bottom: 6px; }
+        h2 { color: #2F5496; margin-top: 26px; }
+        a { color: #0b5cad; font-weight: 600; }
+        a:hover { color: #c0392b; }
+        code { background: #eef1f6; padding: 1px 5px; border-radius: 3px; }
+        table { border-collapse: collapse; }
+        th, td { border: 1px solid #b8c2d1; padding: 6px 12px; text-align: left; }
+        th { background: #2F5496; color: #fff; }
+        #bottom { margin-top: 40px; background: #f4f6fa; padding: 12px 18px; }
+    </style>
+</head>
+<body>
+    <h1 id="top">Working of Hyperlinks using the &lt;a&gt; Tag</h1>
+    <p>The <code>&lt;a&gt;</code> (anchor) tag creates a hyperlink. The <code>href</code>
+       attribute gives the address to go to and the <code>target</code> attribute decides
+       where the linked page opens.</p>
+
+    <!-- href with an absolute URL (a page on another website) -->
+    <h2>1. Absolute URL (another website)</h2>
+    <p><a href="https://www.amrita.edu">Visit Amrita Vishwa Vidyapeetham</a></p>
+
+    <!-- href with a relative URL (a page in the same folder) -->
+    <h2>2. Relative URL (a page in the same folder)</h2>
+    <p><a href="1a.html">Go to Task 1a - Working of Lists</a></p>
+
+    <!-- href with # jumps to an element with that id on the same page -->
+    <h2>3. Link to a section of the same page</h2>
+    <p><a href="#bottom">Jump to the bottom of this page</a></p>
+
+    <!-- mailto: opens the e-mail app -->
+    <h2>4. E-mail link</h2>
+    <p><a href="mailto:student@example.com">Send an e-mail</a></p>
+
+    <!-- target attribute -->
+    <h2>5. The target attribute</h2>
+    <table>
+        <tr><th>Value</th><th>Meaning</th><th>Example</th></tr>
+        <tr>
+            <td><code>_self</code></td>
+            <td>Opens in the same tab (default)</td>
+            <td><a href="https://www.w3schools.com" target="_self">W3Schools</a></td>
+        </tr>
+        <tr>
+            <td><code>_blank</code></td>
+            <td>Opens in a new tab or window</td>
+            <td><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></td>
+        </tr>
+        <tr>
+            <td><code>_parent</code></td>
+            <td>Opens in the parent frame</td>
+            <td><a href="https://www.wikipedia.org" target="_parent">Wikipedia</a></td>
+        </tr>
+        <tr>
+            <td><code>_top</code></td>
+            <td>Opens in the full body of the window</td>
+            <td><a href="https://www.google.com" target="_top">Google</a></td>
+        </tr>
+    </table>
+
+    <!-- title attribute shows a tooltip when the mouse is over the link -->
+    <h2>6. Link with a tooltip (title attribute)</h2>
+    <p><a href="https://github.com" target="_blank"
+          title="Opens GitHub in a new tab">GitHub</a></p>
+
+    <div id="bottom">
+        <h2>Bottom Section</h2>
+        <p>You reached this section using an internal link.</p>
+        <p><a href="#top">Back to top</a></p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1c - Me and My Friend</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 30px 50px; color: #222; }
+        h1 { color: #1F3864; border-bottom: 2px solid #2F5496; padding-bottom: 6px; }
+        .cards { display: flex; gap: 40px; }
+        .card { text-align: center; }
+        .card img { border: 3px solid #2F5496; border-radius: 8px; object-fit: cover; }
+        .card img:hover { border-color: #c0392b; }
+        .card p { font-weight: 600; }
+    </style>
+</head>
+<body>
+    <h1>Me and My Friend</h1>
+    <p>Click on an image to open that person's profile page.</p>
+
+    <div class="cards">
+        <!-- My image: clicking it opens myprofile.html -->
+        <div class="card">
+            <a href="myprofile.html">
+                <img src="image/img001.jpg" alt="My photo" width="250" height="250">
+            </a>
+            <p>Riyan Sunildeth (Me)</p>
+        </div>
+
+        <!-- Friend's image: clicking it opens friendprofile.html -->
+        <div class="card">
+            <a href="friendprofile.html">
+                <img src="image/img002.jpg" alt="My friend's photo" width="250" height="250">
+            </a>
+            <p>Aditya Varma (Friend)</p>
+        </div>
+    </div>
+</body>
+</html>

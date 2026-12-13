@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2a - Working of Tables</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 30px 50px; color: #222; }
+        h1 { color: #1F3864; border-bottom: 2px solid #2F5496; padding-bottom: 6px; }
+        h2 { color: #2F5496; margin-top: 28px; }
+        th { background: #2F5496; color: #fff; }
+        td, th { padding: 8px 14px; text-align: center; }
+        code { background: #eef1f6; padding: 1px 5px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <h1>Working of Tables in HTML</h1>
+    <p><code>&lt;table&gt;</code> creates a table, <code>&lt;tr&gt;</code> a row,
+       <code>&lt;th&gt;</code> a heading cell and <code>&lt;td&gt;</code> a data cell.
+       <code>colspan</code> joins cells across columns and <code>rowspan</code> joins
+       cells down rows.</p>
+
+    <!-- A simple table with border -->
+    <h2>1. Simple Table (border="1")</h2>
+    <table border="1">
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Department</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Anu</td>
+            <td>CSE</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Bala</td>
+            <td>AIE</td>
+        </tr>
+    </table>
+
+    <!-- colspan: "Marks" spans 3 columns, rowspan: "Name" spans 2 rows -->
+    <h2>2. Table using colspan and rowspan</h2>
+    <table border="1">
+        <tr>
+            <th rowspan="2">Name</th>
+            <th colspan="3">Marks</th>
+            <th rowspan="2">Total</th>
+        </tr>
+        <tr>
+            <th>FSD</th>
+            <th>DBMS</th>
+            <th>OS</th>
+        </tr>
+        <tr>
+            <td>Anu</td>
+            <td>85</td>
+            <td>78</td>
+            <td>90</td>
+            <td>253</td>
+        </tr>
+        <tr>
+            <td>Bala</td>
+            <td>72</td>
+            <td>88</td>
+            <td>80</td>
+            <td>240</td>
+        </tr>
+    </table>
+
+    <!-- rowspan in a data cell: one department for two students -->
+    <h2>3. Data cell spanning rows</h2>
+    <table border="1">
+        <tr>
+            <th>Department</th>
+            <th>Student</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td rowspan="2">AIE</td>
+            <td>Chitra</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Deepak</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>CSE</td>
+            <td>Eshan</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td colspan="3">Total students: 3</td>
+        </tr>
+    </table>
+</body>
+</html>

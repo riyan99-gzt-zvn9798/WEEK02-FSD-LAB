@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2b - Class Timetable</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 30px 50px; color: #222; }
+        h1 { color: #1F3864; border-bottom: 2px solid #2F5496; padding-bottom: 6px; }
+        caption { font-size: 20px; font-weight: bold; color: #1F3864; padding-bottom: 8px; }
+        th { background: #2F5496; color: #fff; }
+        td { text-align: center; }
+        .day { background: #dbe4f3; font-weight: bold; }
+        .break { background: #fff3cd; font-weight: bold; }
+        .lab { background: #e2f0d9; }
+    </style>
+</head>
+<body>
+    <h1>Working of Tables - Timetable</h1>
+
+    <!-- border, cellspacing (space between cells), cellpadding (space inside cells) -->
+    <table border="1" cellspacing="2" cellpadding="10">
+        <caption>B.Tech Semester 6 - Weekly Timetable</caption>
+        <tr>
+            <th>Day / Time</th>
+            <th>9:00 - 9:50</th>
+            <th>9:50 - 10:40</th>
+            <th>10:40 - 11:00</th>
+            <th>11:00 - 11:50</th>
+            <th>11:50 - 12:40</th>
+            <th>12:40 - 1:30</th>
+            <th>1:30 - 2:20</th>
+            <th>2:20 - 3:10</th>
+        </tr>
+        <tr>
+            <td class="day">Monday</td>
+            <td>FSD</td>
+            <td>DBMS</td>
+            <!-- one Break cell covers all five days -->
+            <td rowspan="5" class="break">B<br>R<br>E<br>A<br>K</td>
+            <td>OS</td>
+            <td>Maths</td>
+            <!-- one Lunch cell covers all five days -->
+            <td rowspan="5" class="break">L<br>U<br>N<br>C<br>H</td>
+            <!-- one lab takes two periods -->
+            <td colspan="2" class="lab">FSD Lab</td>
+        </tr>
+        <tr>
+            <td class="day">Tuesday</td>
+            <td>DBMS</td>
+            <td>OS</td>
+            <td>FSD</td>
+            <td>Elective</td>
+            <td colspan="2" class="lab">DBMS Lab</td>
+        </tr>
+        <tr>
+            <td class="day">Wednesday</td>
+            <td>Maths</td>
+            <td>FSD</td>
+            <td>DBMS</td>
+            <td>OS</td>
+            <td>Elective</td>
+            <td>Library</td>
+        </tr>
+        <tr>
+            <td class="day">Thursday</td>
+            <td>OS</td>
+            <td>Elective</td>
+            <td>Maths</td>
+            <td>FSD</td>
+            <td colspan="2" class="lab">OS Lab</td>
+        </tr>
+        <tr>
+            <td class="day">Friday</td>
+            <td>Elective</td>
+            <td>Maths</td>
+            <td colspan="2">Seminar</td>
+            <td>DBMS</td>
+            <td>Sports</td>
+        </tr>
+    </table>
+</body>
+</html>

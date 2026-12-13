@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3b - Audio and Video</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 30px 50px; color: #222; }
+        h1 { color: #1F3864; border-bottom: 2px solid #2F5496; padding-bottom: 6px; }
+        h2 { color: #2F5496; margin-top: 26px; }
+        .box { background: #f4f6fa; border-left: 4px solid #2F5496; padding: 14px 20px; }
+        audio { width: 100%; max-width: 500px; }
+        video { width: 100%; max-width: 640px; border-radius: 6px; background: #000; }
+        code { background: #e6eaf2; padding: 1px 5px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <h1>Embedding Audio and Video in HTML5</h1>
+
+    <!-- audio: controls shows play/pause, volume and the seek bar -->
+    <h2>1. Audio using the &lt;audio&gt; tag</h2>
+    <div class="box">
+        <p>The <code>&lt;audio&gt;</code> tag plays a sound file. The <code>controls</code>
+           attribute shows the player and <code>loop</code> repeats it.</p>
+        <audio controls loop>
+            <source src="audio/audio001.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- video: width sets the size, preload="metadata" loads only its length first -->
+    <h2>2. Video using the &lt;video&gt; tag</h2>
+    <div class="box">
+        <p>The <code>&lt;video&gt;</code> tag plays a video file. The <code>&lt;source&gt;</code>
+           tag gives the file and its type; the text inside is shown only if the browser
+           cannot play it.</p>
+        <video controls width="640" preload="metadata">
+            <source src="video/video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</body>
+</html>
